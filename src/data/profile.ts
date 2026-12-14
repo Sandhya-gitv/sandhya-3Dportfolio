@@ -6,7 +6,7 @@ export const PROFILE = {
   degreeFull: 'Bachelor of Technology in Computer Science and Engineering (2028)',
   college: 'L.D.A.H. Rajkiya Engineering College Mainpuri',
   role: 'Placement Coordinator',
-  email: 'sandhya241060@gmail.com',
+  email: 'sandhya241060@recmainpuri.in',
   github: 'https://github.com/Sandhya-gitv',
   linkedin: 'https://www.linkedin.com/in/sanvi147',
   tagline: 'Turning Data Into Decisions.',

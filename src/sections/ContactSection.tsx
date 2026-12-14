@@ -169,6 +169,7 @@ export function ContactSection() {
                   <a
                     href={PROFILE.resumeUrl}
                     download={PROFILE.resumeFilename}
+                    type="application/pdf"
                     className="btn-icy-secondary"
                   >
                     <Download size={16} />

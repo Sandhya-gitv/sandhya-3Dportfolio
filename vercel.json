@@ -1,7 +1,8 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!assets/|certificates/|projects/|.*\\.(?:pdf|png|jpg|jpeg|svg|webp|ico|css|js|txt|json|woff2?)$).*)",
       "destination": "/index.html"
     }
   ],
@@ -10,8 +11,20 @@
       "source": "/resume.pdf",
       "headers": [
         {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Sandhya_Singh_Data_Analyst_Resume.pdf\""
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
           "key": "Cache-Control",
-          "value": "public, max-age=3600"
+          "value": "public, max-age=300"
         }
       ]
     },

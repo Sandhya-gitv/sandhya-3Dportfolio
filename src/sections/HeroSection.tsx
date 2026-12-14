@@ -333,6 +333,7 @@ export function HeroSection() {
               <a
                 href={PROFILE.resumeUrl}
                 download={PROFILE.resumeFilename}
+                type="application/pdf"
                 className="btn-icy-ghost"
               >
                 <Download size={15} />
